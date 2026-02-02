@@ -1,7 +1,7 @@
 # Hi, I'm Chirag 👋
 
 🚀 MERN Stack Developer  
-💻 React | TypeScript | Node.js | MongoDB  
+💻 React | JavaScript | Node.js | MongoDB  
 
 ---
 
@@ -13,9 +13,9 @@
 ---
 
 ## 🛠 Tech Stack
-- Frontend: React, TypeScript, Tailwind CSS  
+- Frontend: React, JavaScript, TypeScript, Tailwind CSS  
 - Backend: Node.js, Express  
-- Database: MongoDB  
+- Database: MongoDB, MySQL 
 - Tools: Git, GitHub, Postman  
 
 ---
