@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Chirag 👋
 
-<!--
-**chiragdhigan001/chiragdhigan001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 MERN Stack Developer  
+💻 React | TypeScript | Node.js | MongoDB  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- Passionate Full Stack Developer  
+- Building real-world web applications  
+- Learning advanced React & Backend  
+
+---
+
+## 🛠 Tech Stack
+- Frontend: React, TypeScript, Tailwind CSS  
+- Backend: Node.js, Express  
+- Database: MongoDB  
+- Tools: Git, GitHub, Postman  
+
+---
+
+## 📌 Projects
+- Weather App (React + TS)
+- Authentication System (JWT + OTP)
+
+---
+
+## 📫 Contact
+- LinkedIn: your-link  
+- Portfolio: coming soon
