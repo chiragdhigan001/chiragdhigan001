@@ -27,5 +27,5 @@
 ---
 
 ## 📫 Contact
-- LinkedIn: your-link  
+- LinkedIn: your_link  
 - Portfolio: coming soon
