@@ -27,5 +27,5 @@
 ---
 
 ## 📫 Contact
-- LinkedIn: your_link  
+- LinkedIn: https://www.linkedin.com/in/chirag-dhigan-3b796637b  
 - Portfolio: coming soon
