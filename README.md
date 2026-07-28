@@ -29,3 +29,7 @@
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/chirag-dhigan-3b796637b  
 - Portfolio: coming soon
+
+
+💻 Tech Stack:
+Java JavaScript TypeScript Python Firebase MySQL Supabase Redis Postgres GitHub Actions TailwindCSS Vite React Firebase Docker Vercel NodeJS MongoDB Docker Vercel Java JavaScript JWT Express.js Three js NodeJS Python FastAPI Socket.io Nodemon React Router
