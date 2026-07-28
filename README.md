@@ -15,7 +15,7 @@ Backend-focused software engineer skilled in building secure, scalable full-stac
 
 - 🎓 B.Tech, Computer Science & Engineering, 2023–2026
 - 📍 Based in Delhi, India
-- 🔍 Currently looking for **paid backend / MERN stack internship** opportunities
+- 🔍 Currently looking for better opportunities
 - 🛡️ Interested in backend architecture, auth/encryption, and DevOps automation
 
 ---
