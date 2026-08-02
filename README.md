@@ -86,7 +86,7 @@ A privacy-first document processing web app with a zero-upload, local-first arch
 
 ### 🎯 Currently Focused On
 
-- Daily DSA practice to sharpen problem-solving for interviews
+- 🧠 Daily DSA practice to sharpen problem-solving for interviews
 - 🔐 Backend architecture — auth, encryption, and secure API design
 - ⚙️ CI/CD automation and containerized deployments
 - ⚡ Always learning. Always building.
